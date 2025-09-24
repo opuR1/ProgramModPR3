@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\sommer_al\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\sommer_al\\sommer_al\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|solutionrelative:sommer_al\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\sommer_al\\sommer_al\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|solutionrelative:sommer_al\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|g:\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043E\u0434\\sommer_al\\sommer_al\\pages\\autho.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|solutionrelative:sommer_al\\pages\\autho.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|g:\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043E\u0434\\sommer_al\\sommer_al\\pages\\autho.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|solutionrelative:sommer_al\\pages\\autho.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|g:\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u043E\u0434\\sommer_al\\sommer_al\\pages\\client.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9AC482A5-EEB2-45F5-80C5-29CE17A07BC6}|sommer_al\\sommer_al.csproj|solutionrelative:sommer_al\\pages\\client.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Client.xaml",
+              "DocumentMoniker": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\sommer_al\\sommer_al\\Pages\\Client.xaml",
+              "RelativeDocumentMoniker": "sommer_al\\Pages\\Client.xaml",
+              "ToolTip": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\sommer_al\\sommer_al\\Pages\\Client.xaml",
+              "RelativeToolTip": "sommer_al\\Pages\\Client.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-24T10:46:23.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pages\\Autho.xaml.cs",
+              "DocumentMoniker": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\sommer_al\\sommer_al\\Pages\\Autho.xaml.cs",
+              "RelativeDocumentMoniker": "sommer_al\\Pages\\Autho.xaml.cs",
+              "ToolTip": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\sommer_al\\sommer_al\\Pages\\Autho.xaml.cs",
+              "RelativeToolTip": "sommer_al\\Pages\\Autho.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAjwB0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:20:13.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Autho.xaml",
+              "DocumentMoniker": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\sommer_al\\sommer_al\\Pages\\Autho.xaml",
+              "RelativeDocumentMoniker": "sommer_al\\Pages\\Autho.xaml",
+              "ToolTip": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\sommer_al\\sommer_al\\Pages\\Autho.xaml",
+              "RelativeToolTip": "sommer_al\\Pages\\Autho.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-24T10:17:31.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\sommer_al\\sommer_al\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "sommer_al\\MainWindow.xaml.cs",
+              "ToolTip": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\sommer_al\\sommer_al\\MainWindow.xaml.cs",
+              "RelativeToolTip": "sommer_al\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvxoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T09:28:39.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\sommer_al\\sommer_al\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "sommer_al\\MainWindow.xaml",
+              "ToolTip": "G:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u041C\u043E\u0434\\sommer_al\\sommer_al\\MainWindow.xaml",
+              "RelativeToolTip": "sommer_al\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-10T09:28:40.526Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
